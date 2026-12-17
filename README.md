@@ -36,6 +36,6 @@ Created as part of the Upstart Game Development Internship – Level 1 assignmen
 
 Watch the gameplay video:
 
-[**Precision Jump – Gameplay Demo**](https://youtu.be/Z5-0ONRz2-A)
+Watch Precision Jump – Gameplay Demo (https://youtu.be/yi7p3vFzvZQ)
 
 The video demonstrates player movement, variable-height jumping, precision platforming, moving platforms, level completion, and restart functionality.
