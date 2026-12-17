@@ -34,6 +34,8 @@ The game focuses on precise movement, controlled jumping, and platforming challe
 Created as part of the Upstart Game Development Internship – Level 1 assignment.
 ## Gameplay Demonstration
 
-Watch the gameplay video here:
+Watch the gameplay video:
 
-[**Watch Gameplay Demo**](gameplay-demo.mp4)
+[**Precision Jump – Gameplay Demo**](https://youtu.be/Z5-0ONRz2-A)
+
+The video demonstrates player movement, variable-height jumping, precision platforming, moving platforms, level completion, and restart functionality.
