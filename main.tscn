@@ -1,0 +1,170 @@
+[gd_scene format=3 uid="uid://di2jmigwltkya"]
+
+[ext_resource type="PackedScene" uid="uid://c1a8ig40r7ybp" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://e1krss684w54" path="res://moving_body.gd" id="2_0xm2m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h2yge"]
+size = Vector2(30.5, 650)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ig7tw"]
+size = Vector2(64, 328)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
+size = Vector2(112, 264)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1bvp3"]
+size = Vector2(128, 344)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lquwl"]
+size = Vector2(128, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7mycd"]
+size = Vector2(104, 344)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_272bh"]
+size = Vector2(64, 376)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5vw27"]
+size = Vector2(8, 16)
+
+[node name="Main" type="Node2D" unique_id=1573347275]
+
+[node name="Player" parent="." unique_id=1113487468 instance=ExtResource("1_ig7tw")]
+process_mode = 3
+position = Vector2(16, 312)
+
+[node name="Boundary1" type="StaticBody2D" parent="." unique_id=1659207123]
+position = Vector2(1168, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boundary1" unique_id=823979925]
+position = Vector2(-0.75, 328)
+shape = SubResource("RectangleShape2D_h2yge")
+
+[node name="Boundary2" type="StaticBody2D" parent="." unique_id=1990809889]
+position = Vector2(-16, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boundary2" unique_id=1386125344]
+position = Vector2(1.5, 328)
+shape = SubResource("RectangleShape2D_h2yge")
+
+[node name="g1" type="StaticBody2D" parent="." unique_id=1455292709]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="g1" unique_id=354335277]
+position = Vector2(32, 484)
+shape = SubResource("RectangleShape2D_ig7tw")
+
+[node name="Polygon2D" type="Polygon2D" parent="g1" unique_id=71975808]
+color = Color(0.08959997, 1, 0.31719995, 1)
+polygon = PackedVector2Array(0, 320, 0, 336, 64, 336, 64, 320)
+
+[node name="Polygon2D2" type="Polygon2D" parent="g1" unique_id=956272254]
+color = Color(1, 0.7058824, 0.32941177, 1)
+polygon = PackedVector2Array(0, 336, 0, 648, 64, 648, 64, 336)
+
+[node name="g2" type="StaticBody2D" parent="." unique_id=1262328246]
+position = Vector2(-40, 8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="g2" unique_id=800473773]
+position = Vector2(232, 508)
+shape = SubResource("RectangleShape2D_0xm2m")
+
+[node name="Polygon2D" type="Polygon2D" parent="g2" unique_id=1618507314]
+color = Color(0.019865334, 1, 0.4132272, 1)
+polygon = PackedVector2Array(176, 376, 176, 392, 288, 392, 288, 376)
+
+[node name="Polygon2D2" type="Polygon2D" parent="g2" unique_id=1154887138]
+color = Color(1, 0.68235296, 0.2784314, 1)
+polygon = PackedVector2Array(176, 392, 176, 640, 288, 640, 288, 392)
+
+[node name="g3" type="StaticBody2D" parent="." unique_id=716187114]
+position = Vector2(0, 48)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="g3" unique_id=146093577]
+position = Vector2(448, 428)
+shape = SubResource("RectangleShape2D_1bvp3")
+
+[node name="Polygon2D" type="Polygon2D" parent="g3" unique_id=1832838770]
+color = Color(0.0034042597, 1, 0.36252385, 1)
+polygon = PackedVector2Array(384, 256, 384, 272, 512, 272, 512, 256)
+
+[node name="Polygon2D2" type="Polygon2D" parent="g3" unique_id=950074807]
+color = Color(1, 0.68235296, 0.2784314, 1)
+polygon = PackedVector2Array(384, 272, 384, 600, 512, 600, 512, 272)
+
+[node name="AnimatableBody2D" type="AnimatableBody2D" parent="." unique_id=1699423817]
+position = Vector2(632, 376)
+script = ExtResource("2_0xm2m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D" unique_id=203983930]
+position = Vector2(72, 24)
+shape = SubResource("RectangleShape2D_lquwl")
+
+[node name="Polygon2D" type="Polygon2D" parent="AnimatableBody2D" unique_id=73736074]
+color = Color(0, 1, 0.31139135, 1)
+polygon = PackedVector2Array(8, 0, 8, 16, 136, 16, 136, 0)
+
+[node name="Polygon2D2" type="Polygon2D" parent="AnimatableBody2D" unique_id=93915850]
+color = Color(1, 0.683794, 0.27888978, 1)
+polygon = PackedVector2Array(8, 16, 136, 16, 136, 48, 8, 48)
+
+[node name="g4" type="StaticBody2D" parent="." unique_id=95623281]
+position = Vector2(968, 312)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="g4" unique_id=606017188]
+position = Vector2(20, 164)
+shape = SubResource("RectangleShape2D_7mycd")
+
+[node name="Polygon2D" type="Polygon2D" parent="g4" unique_id=1824694570]
+position = Vector2(-24, 0)
+color = Color(0, 1, 0.3418579, 1)
+polygon = PackedVector2Array(-8, -8, -8, 8, 96, 8, 96, -8)
+
+[node name="Polygon2D2" type="Polygon2D" parent="g4" unique_id=29708497]
+color = Color(1, 0.68235296, 0.2784314, 1)
+polygon = PackedVector2Array(-32, 8, 72, 8, 72, 336, -32, 336)
+
+[node name="g5" type="StaticBody2D" parent="." unique_id=426516975]
+position = Vector2(1056, 256)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="g5" unique_id=1760422390]
+position = Vector2(64, 204)
+shape = SubResource("RectangleShape2D_272bh")
+
+[node name="Polygon2D" type="Polygon2D" parent="g5" unique_id=1928225286]
+color = Color(0, 1, 0.257519, 1)
+polygon = PackedVector2Array(32, 16, 32, 32, 96, 32, 96, 16)
+
+[node name="Polygon2D2" type="Polygon2D" parent="g5" unique_id=436487565]
+color = Color(1, 0.68235296, 0.2784314, 1)
+polygon = PackedVector2Array(32, 32, 32, 392, 96, 392, 96, 32)
+
+[node name="finish" type="Area2D" parent="." unique_id=1279362919]
+position = Vector2(1128, 200)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="finish" unique_id=843400419]
+position = Vector2(20, 64)
+shape = SubResource("RectangleShape2D_5vw27")
+
+[node name="Polygon2D" type="Polygon2D" parent="finish" unique_id=741865268]
+position = Vector2(0, 57.6)
+scale = Vector2(1, 0.2)
+color = Color(1, 0.1868993, 0.21674842, 1)
+polygon = PackedVector2Array(16, -8, 16, 32, 16, 72, 24, 72, 24, -8)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1015686746]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=449041334]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="CanvasLabel" type="Label" parent="CanvasLayer" unique_id=1464121307]
+offset_left = 16.0
+offset_right = 112.0
+offset_bottom = 83.0
+theme_override_font_sizes/font_size = 60
+
+[node name="Label2" type="Label" parent="CanvasLayer" unique_id=1109796910]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[connection signal="body_entered" from="finish" to="Player" method="_on_finish_body_entered"]
