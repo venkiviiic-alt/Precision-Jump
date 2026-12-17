@@ -32,3 +32,8 @@ The game focuses on precise movement, controlled jumping, and platforming challe
 
 ## Project
 Created as part of the Upstart Game Development Internship – Level 1 assignment.
+## Gameplay Demonstration
+
+Watch the gameplay video here:
+
+[**Watch Gameplay Demo**](gameplay-demo.mp4)
